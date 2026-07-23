@@ -71,13 +71,14 @@ An AI-powered Full Stack MERN application that enables users to build profession
 
 
 ## 👩‍💻 Author
+ **Team Members**
+**-Shambhavi Rai**
+**-Pallavi Raj Singh**
+**-Nayan Dixit**
 
-**Shambhavi Rai**
 
 B.Tech Information Technology
 
 
 
-## 📄 License
 
-This project is licensed under the MIT License.
