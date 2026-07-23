@@ -74,10 +74,7 @@ An AI-powered Full Stack MERN application that enables users to build profession
  **Team Members**
 **-Shambhavi Rai**
 **-Pallavi Raj Singh**
-**-Nayan Dixit**
-
-
-B.Tech Information Technology
+**-Nayan Dixit **
 
 
 
