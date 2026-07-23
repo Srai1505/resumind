@@ -110,7 +110,7 @@ const Landing = () => {
       </section>
 
       <footer className="border-t border-ink-800/8 px-6 py-8 text-center text-sm text-ink500/50 dark:border-white/8 dark:text-slate-500">
-        Built with the MERN stack.
+         Built with the MERN stack by Shambhavi Rai.
       </footer>
     </div>
   );
