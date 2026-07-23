@@ -41,33 +41,6 @@ An AI-powered Full Stack MERN application that enables users to build profession
 - Google Gemini API
 
 
-
-## 📂 Project Structure
-
-
-AI-Resume-Builder/
-│
-├── client/
-│   ├── public/
-│   ├── src/
-│   └── package.json
-│
-├── server/
-│   ├── config/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── utils/
-│   └── package.json
-│
-├── README.md
-└── .gitignore
-
-
-
-
-
 ## 🤖 AI Capabilities
 
 - Resume Analysis
@@ -81,7 +54,9 @@ AI-Resume-Builder/
 
 
 
-
+## Live Demo Link
+- Frontend: https://resumind-six-murex.vercel.app/
+- Backend: https://resumind-bslu.onrender.com
 
 ## 📌 Future Improvements
 
