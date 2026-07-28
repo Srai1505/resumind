@@ -1,4 +1,4 @@
-oo9# 🤖 AI Resume Builder & Analyzer
+# 🤖 AI Resume Builder & Analyzer
 
 An AI-powered Full Stack MERN application that enables users to build professional resumes, analyze resume quality using AI, improve ATS compatibility, and export resumes in a clean, modern format.
 
