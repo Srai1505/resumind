@@ -1,4 +1,4 @@
-# 🤖 AI Resume Builder & Analyzer
+oo9# 🤖 AI Resume Builder & Analyzer
 
 An AI-powered Full Stack MERN application that enables users to build professional resumes, analyze resume quality using AI, improve ATS compatibility, and export resumes in a clean, modern format.
 
@@ -74,7 +74,7 @@ An AI-powered Full Stack MERN application that enables users to build profession
  **Team Members**
 **-Shambhavi Rai**
 **-Pallavi Raj Singh**
-**-Nayan Dixit **
+**-Nayan Dixit**
 
 
 
